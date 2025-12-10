@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>世界一甘いお店｜お問い合わせ</title>
+  <!-- CSSファイルを読み込む -->
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+  <!-- ヘッダー -->
+  <header class="site-header">
+<!--
+      <h1>世界一甘いお店</h1>
+-->
+      <h2>世界一甘いお店</h2>
+  </header>
+
+  <!-- コンテナ（左ナビ＋右フォーム） -->
+  <div class="container">
+    <!-- 左ナビ -->
+    <nav class="sidebar">
+      <ul>
+        <li><a href="https://orange-yamagishi.com/index.html">トップ</a></li>
+        <li><a href="https://orange-yamagishi.com/index.html">新着情報</a></li>
+        <li><a href="https://orange-yamagishi.com/pickup.html">おすすめのスイーツ</a></li>
+        <li><a href="https://orange-yamagishi.com/mail.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+
+    <!-- 右フォーム -->
+    <main class="main">
+      <form action="#" method="post">
+        <table class="contact-table">
+          <tr>
+            <td>お名前</td>
+            <td><input type="text" class="chars-40" name="name" size="40"></td>
+          </tr>
+          <tr>
+            <td>お近くのお店</td>
+            <td>
+              <select name="shop">
+                <option value="hokkaido">北海道・東北</option>
+                <option value="kanto">関東</option>
+                <option value="chubu">中部</option>
+                <option value="kansai">関西</option>
+                <option value="chugoku">中国・四国</option>
+                <option value="kyushu">九州・沖縄</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>電話</td>
+            <td><input type="text" class="chars-40" name="phone" size="40"></td>
+          </tr>
+          <tr>
+            <td>電話番号</td>
+            <td><input type="text" class="chars-40" name="tel" size="40"></td>
+          </tr>
+          <tr>
+            <td>メールアドレス</td>
+            <td><input type="email" class="chars-40" name="email" size="40"></td>
+          </tr>
+          <tr>
+            <td>お問い合わせ種類</td>
+            <td>
+              <label><input type="radio" name="type" value="product"> 商品について</label>
+              <label><input type="radio" name="type" value="staff"> 従業員について</label>
+            </td>
+          </tr>
+          <tr>
+            <td>お問い合わせ内容</td>
+            <td>
+              <textarea name="message" cols="30" rows="5" placeholder="詳細を入力してください"></textarea>
+            </td>
+          </tr>
+        </table>
+        <div class="submit-area">
+          <input type="submit" value="送信">
+        </div>
+      </form>
+    </main>
+  </div>
+
+  <!-- フッター（不要なので削除済み） -->
+</body>
+
+<!--
+<footer class="site-header">
+-->
+<footer class="site-footer">
+
+</footer>
+
+</html>
